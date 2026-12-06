@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gradient generator</title>
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="main-4">
+      <div class="header">
+        <div class="logo">
+          <a href="index.html">
+            <h2>
+              <span class="name-1">ahmad</span> <span class="name-2">raza</span>
+            </h2>
+          </a>
+        </div>
+        <nav>
+          <a href="three-color.html">3-Color-Gradient</a>
+          <a href="multipleColor.html">Multiple-Color-Gradient</a>
+          <a href="text-gradient.html">Text-Gradient</a>
+        </nav>
+      <i class="ri-bar-chart-horizontal-line"></i>
+
+      </div>
+      <div class="content">
+        <h1>Get Text Gradient Color</h1>
+        <div class="choose-background">
+          <p>Choose Sample Background Color for better experience</p>
+          <input type="color" id="background-color" />
+        </div>
+        <div class="input-color">
+          <p>Select Text Colors</p>
+          <div class="colors">
+            <input type="color" id="color1" />
+            <input type="color" id="color2" />
+          </div>
+          <div class="sample-div">
+            <h2 class="sample">SAMPLE TEXT</h2>
+          </div>
+        </div>
+        <div class="orientation">
+          <p>Choose Orientation</p>
+          <div class="directions">
+            <i title="to right top" class="ri-arrow-right-up-line"></i>
+            <i title="to right" class="ri-arrow-right-line"></i>
+            <i title="to right bottom" class="ri-arrow-right-down-line"></i>
+            <i title="to bottom" class="ri-arrow-down-line"></i>
+            <i title="to left bottom" class="ri-arrow-left-down-line"></i>
+            <i title="to left" class="ri-arrow-left-line"></i>
+            <i title="to left top" class="ri-arrow-left-up-line"></i>
+            <i title="to top" class="ri-arrow-up-line to-top"></i>
+          </div>
+        </div>
+        <div class="get-color">
+          <h2>Copy CSS Code:</h2>
+          <p class="change-content">
+            background-image: linear-gradient(to right, #000000 , #000000);
+            <br />
+            background-clip: text;
+            <br />
+            color: transparent;
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="text-gradient.js"></script>
+  </body>
+</html>
