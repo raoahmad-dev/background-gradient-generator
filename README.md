@@ -4,7 +4,7 @@ A JavaScript-based web application that allows users to create different types o
 
 ## 🌐 Live Demo
 
-[Visit Background Gradient Generator](https://raoahmad.netlify.app/)
+[Visit Background Gradient Generator](https://appgradientgenerator.netlify.app/)
 
 ## ✨ Features
 
